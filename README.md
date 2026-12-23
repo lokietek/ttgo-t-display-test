@@ -11,6 +11,20 @@ on-board buttons. This is not intended for the T-Display-S3.
 
 Status: hardware-verified on 2026-12-23 — the display and both buttons work.
 
+## Zdjęcia / Photos
+
+Test kolorów po starcie / Colour bars shown at startup:
+
+![Test kolorów na TTGO T-Display](images/01-color-bars.jpg)
+
+Liczniki przycisków GPIO0 i GPIO35 / GPIO0 and GPIO35 button counters:
+
+![Test przycisków na TTGO T-Display](images/02-button-test.jpg)
+
+Tył płytki / Back of the board:
+
+![Tył płytki TTGO T-Display](images/03-board-back.jpg)
+
 ## Pliki
 
 - `ttgo-t-display-test.ino` — kod źródłowy Arduino.
