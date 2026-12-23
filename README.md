@@ -3,11 +3,13 @@
 Program testowy dla klasycznej płytki **TTGO/LilyGO T-Display** z ESP32
 i wyświetlaczem ST7789 135×240. Nie jest przeznaczony dla T-Display-S3.
 
-Status: program skompilowany, oczekuje na potwierdzenie działania na sprzęcie.
+Status: potwierdzone na sprzęcie 23.12.2026 — wyświetlacz i oba przyciski działają.
 
 Hardware test for the classic **TTGO/LilyGO T-Display** board with an ESP32
 and a 135×240 ST7789 display. It checks the display, backlight and both
 on-board buttons. This is not intended for the T-Display-S3.
+
+Status: hardware-verified on 2026-12-23 — the display and both buttons work.
 
 ## Pliki
 
