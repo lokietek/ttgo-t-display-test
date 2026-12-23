@@ -45,3 +45,11 @@ bo płytka może wejść w tryb wgrywania zamiast uruchomić program.
 
 Piny wyświetlacza: MOSI GPIO19, SCLK GPIO18, CS GPIO5, DC GPIO16,
 RST GPIO23, podświetlenie GPIO4. Przyciski: GPIO0 i GPIO35.
+
+## Autor / Author
+
+FlyLokietek — paramotoholik 🪂
+
+## Licencja / License
+
+MIT — zobacz plik [`LICENSE`](LICENSE).
