@@ -1,3 +1,5 @@
+// Kod powstal przy pomocy AI (Muse); testy na sprzecie i decyzje projektowe: FlyLokietek.
+//
 // Test klasycznej plytki TTGO/LilyGO T-Display (ESP32 + ST7789 135x240).
 // Sprawdza wyswietlacz, podswietlenie i oba przyciski.
 // Przyciski: GPIO0 (BOOT) oraz GPIO35, oba aktywne w stanie LOW.

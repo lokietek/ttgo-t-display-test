@@ -64,6 +64,10 @@ RST GPIO23, podświetlenie GPIO4. Przyciski: GPIO0 i GPIO35.
 
 FlyLokietek — paramotoholik 🪂
 
+Kod powstał przy pomocy AI (Muse); testy na sprzęcie i decyzje projektowe: FlyLokietek.
+
+The code was created with the help of AI (Muse); hardware testing and design decisions: FlyLokietek.
+
 ## Licencja / License
 
 MIT — zobacz plik [`LICENSE`](LICENSE).
